@@ -1,0 +1,2 @@
+zendriver==0.20.0
+pyinstaller==6.16.0

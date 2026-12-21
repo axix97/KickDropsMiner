@@ -1,0 +1,24 @@
+# Local runtime, test and build output
+.venv/
+env/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.exe
+*.zip
+*.log*
+*.lock
+*.jar
+*.db
+*.sqlite*
+Browser/
+*profile*/
+*cache*/
+.env*
+*.key
+*.pem
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
